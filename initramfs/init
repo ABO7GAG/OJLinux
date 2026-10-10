@@ -8,5 +8,6 @@ export PATH=/bin:/sbin:/usr/bin:/usr/sbin
 
 echo "OJLinux: Initramfs started"
 echo "OJLinux: Waiting for root filesystem setup"
+echo "OJ: OJ is TALKING..."
 
 exec /bin/busybox sh
